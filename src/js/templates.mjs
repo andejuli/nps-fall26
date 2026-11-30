@@ -136,7 +136,7 @@ export function vcDirectionsTemplate(data) {
 export function vcContactsTemplate(data) {
   return `<section class="vc-contact__email">
             <h3>Email Address</h3>
-            <a href="email:${data.emailAddresses[0].emailAddress}">Send this visitor center an email</a>
+            <a href="email:${data.emailAddresses[0].emailAddress}">${data.emailAddresses[0].emailAddress}</a>
           </section>
           <section class="vc-contact__phone">
             <h3>Phone numbers</h3>
